@@ -28,8 +28,13 @@ wiki for gregorynicholas.github.com
         - `$`:  `gem update github-pages`
 - *jekyll plugins*
     - https://help.github.com/articles/adding-jekyll-plugins-to-a-github-pages-site/
+    - https://pages.github.com/versions/
     - repository metadata:
         - https://github.com/jekyll/github-metadata
+    - mentions-on-github-pages
+        - https://help.github.com/articles/mentions-on-github-pages/
+    - *themes*
+        - https://github.com/pages-themes
 
 ***
 
