@@ -18,7 +18,18 @@ wiki for gregorynicholas.github.com
 - http://jekit.codeforamerica.org
 - blogging with jekyll:
     - https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/
-- https://github.com/jekyll/github-metadata
+- *pages gem*
+    - https://github.com/github/pages-gem
+    - `Gemfile`:  `gem 'github-pages', group: :jekyll_plugins`
+    - `$`:  `bundle exec github-pages versions`
+    - `github-pages health-check`
+        - health-check: https://github.com/github/pages-health-check
+    - updating:
+        - `$`:  `gem update github-pages`
+- *jekyll plugins*
+    - https://help.github.com/articles/adding-jekyll-plugins-to-a-github-pages-site/
+    - repository metadata:
+        - https://github.com/jekyll/github-metadata
 
 ***
 
@@ -36,8 +47,19 @@ wiki for gregorynicholas.github.com
 
 *builds*
 
+- deploying github pages:
+    - https://docs.travis-ci.com/user/deployment/pages/
 - customizing builds:
     - https://docs.travis-ci.com/user/customizing-the-build/#Customizing-the-Build-Step
 
+```yaml
+
+deploy:
+  provider: pages
+  skip_cleanup: true
+  github_token: $GITHUB_TOKEN # Set in travis-ci.org dashboard
+  on:
+    branch: master
+```
 
 ***
