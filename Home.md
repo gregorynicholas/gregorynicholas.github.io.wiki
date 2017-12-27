@@ -35,6 +35,11 @@ wiki for gregorynicholas.github.com
         - https://help.github.com/articles/mentions-on-github-pages/
     - *themes*
         - https://github.com/pages-themes
+        - cayman:  https://github.com/pages-themes/cayman
+        - `_config.yml`
+            - `theme: jekyll-theme-cayman`
+            - `title: [The title of your site]`
+            - `description: [A short description of your site's purpose]`
 
 ***
 
