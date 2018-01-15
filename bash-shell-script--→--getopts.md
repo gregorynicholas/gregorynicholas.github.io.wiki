@@ -1,6 +1,9 @@
 
+see https://github.com/arduino/Arduino/blob/master/libraries/WiFi/extras/scripts/ArduinoWifiShield_upgrade.sh
 
-https://github.com/arduino/Arduino/blob/master/libraries/WiFi/extras/scripts/ArduinoWifiShield_upgrade.sh
+contains nice example for usage of `getopts` within
+a bash command-line executable script to
+parse arguments (options, flags)
 
 ```sh
 #!/bin/sh
